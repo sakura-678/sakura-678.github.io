@@ -1,0 +1,19 @@
+{
+  "name": "マイ栄養＆運動ログ",
+  "short_name": "マイ栄養ログ",
+  "description": "全22栄養素・運動消費カロリー・AI管理栄養士アドバイスを記録できるパーソナル健康管理アプリ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f5",
+  "theme_color": "#2e7d32",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%232e7d32'/%3E%3Ctext x='50%25' y='54%25' font-size='270' text-anchor='middle' dominant-baseline='middle'%3E%F0%9F%A5%97%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
